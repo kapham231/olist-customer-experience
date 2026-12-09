@@ -111,7 +111,7 @@ Key metrics and visuals include:
 - Monthly delivery and review trends
 - Performance comparisons across customer states
 
-![Overview](outputs/dashboard_screenshots/01_overview.png)
+![Overview](screenshots/01_overview.png)
 
 ### 2. Delivery Performance
 
@@ -127,7 +127,7 @@ Key metrics and visuals include:
 - Late delivery rates by customer state
 - Delivery time distribution
 
-![Delivery Performance](outputs/dashboard_screenshots/02_delivery_performance.png)
+![Delivery Performance](screenshots/02_delivery_performance.png)
 
 ### 3. Customer Experience
 
@@ -143,7 +143,7 @@ Key metrics and visuals include:
 - Review trends over time
 - Review performance by customer state
 
-![Customer Experience](outputs/dashboard_screenshots/03_customer_experience.png)
+![Customer Experience](screenshots/03_customer_experience.png)
 
 ## Key Business Insights
 
