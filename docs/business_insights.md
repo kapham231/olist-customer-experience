@@ -54,3 +54,35 @@ Việc giao hàng trễ không chỉ làm giảm trải nghiệm đơn lẻ mà 
 	• Cài đặt cảnh báo tự động cho bộ phận vận hành khi đơn hàng chạm mốc trễ 3 ngày để thúc đẩy đơn vị vận chuyển ưu tiên xử lý, tránh để đơn rơi vào vùng "điểm gãy" (4–7 ngày).
 	• Tự động gửi tin nhắn xin lỗi kèm voucher bồi thường nhỏ cho khách hàng khi đơn hàng bước sang ngày trễ thứ 4 để xoa dịu tâm lý, giảm tỷ lệ đánh giá 1–2 sao.
 - Siết chặt KPI với đối tác vận chuyển: Đưa tỷ lệ đơn hàng trễ > 3 ngày (thay vì chỉ tính trễ hạn chung chung) vào tiêu chí đánh giá và phạt hợp đồng đối với các đơn vị giao hàng.
+
+--------------------------------------------------------------------------------------------------------------------------------
+## Insight — Impact of Product on Reviews (Update 28/12/2026)
+
+### Observation
+Hai category nổi bật với mức độ đánh giá thấp cao là movies_escritorio và fashion_roupa_masculina, trong đó:
+- movies_escritorio có lượng lớn lượt đánh giá thấp cao.
+- fashion_roupa_masculina có tỷ lệ đánh giá thấp cao.
+
+### Evidence
+- movies_escritorio:
+	• Average Review Score: 3.62
+	• Low Review Rate: 22.62%
+	• Low Review / Total Order: 285/1273 
+- fashion_roupa_masculina:
+	• Average Review Score: 3.7
+	• Low Review Rate: 26.36%
+	• Low Review / Total Order: 29/112
+
+### Interpretation
+Cả hai loại đều cho thấy dấu hiệu mức độ hài lòng của khách hàng tương đối yếu, mặc dù tác động kinh doanh của chúng khác nhau. Nhìn chung, những phát hiện này chỉ ra rằng cả hai danh mục đều đáng được điều tra thêm, nhưng chúng nên được ưu tiên khác nhau dựa trên số lượng đặt hàng và mức độ đánh giá thấp.
+
+### Business Implication
+Lượng đánh giá thấp trong **movies_escritorio** có thể cho thấy vấn đề tiềm ẩn về sự hài lòng của khách hàng ảnh hưởng đến số lượng đơn đặt hàng đáng kể. Nếu tình trạng này tiếp tục, nó có thể ảnh hưởng tiêu cực đến việc giữ chân khách hàng, danh tiếng sản phẩm và các quyết định mua hàng trong tương lai.
+
+Đối với **fashion_roupa_masculina**, Tỷ lệ đánh giá thấp tương đối cao có thể cho thấy vấn đề về mức độ hài lòng của khách hàng tập trung hơn. Mặc dù lượng đơn hàng nhỏ hơn nhưng trải nghiệm khách hàng kém liên tục có thể ảnh hưởng đến danh tiếng của danh mục và hạn chế tiềm năng tăng trưởng của danh mục.
+
+### Recommendation
+- Kiểm tra category **movies_escritorio**: Ưu tiên kiểm tra phản hồi của khách hàng và xác định các khiếu nại định kỳ để hiểu các yếu tố góp phần khiến số lượng đánh giá thấp cao.
+- Tiếp tục theo dõi category **fashion_roupa_masculina**: Tiến hành đánh giá sâu hơn phản hồi của khách hàng để xác định các vấn đề tiềm ẩn về chất lượng sản phẩm, kích cỡ, mô tả sản phẩm hoặc các vấn đề liên quan đến kỳ vọng. Khối lượng đặt hàng tương đối nhỏ cũng cần được xem xét trước khi đưa ra các quyết định kinh doanh lớn.
+- Phân tích các mẫu đánh giá cùng với hiệu suất hoạt động: So sánh các danh mục đánh giá thấp với hiệu suất phân phối, bao gồm tỷ lệ giao hàng trễ và thời gian giao hàng, để điều tra xem liệu các vấn đề vận hành có thể liên quan đến mức độ hài lòng của khách hàng thấp hơn hay không.
+- Theo dõi hiệu suất category theo thời gian: Theo dõi Điểm đánh giá trung bình và Tỷ lệ đánh giá thấp để xác định xem mức độ hài lòng của khách hàng có cải thiện sau các hành động khắc phục đã được thực thi hay không.
