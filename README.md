@@ -168,7 +168,6 @@ See [`docs/business_insights.md`](docs/business_insights.md) for detailed findin
 - Observed differences between late and on-time orders do not establish that delivery delays directly cause lower customer satisfaction.
 - Geographical comparisons should be interpreted alongside order volumes and sample sizes.
 - Recommendations are exploratory and should be evaluated with additional operational context before implementation.
-- Has not yet delved into an analysis of the customer experience for each individual product item. (will be added asap)
 
 ## Repository Structure
 
